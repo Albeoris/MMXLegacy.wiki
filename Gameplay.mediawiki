@@ -1,0 +1,11 @@
+{|
+!Key
+!Type
+!Default
+!Description
+|-
+|GenerateCompatibleEquipmentRetriesNumber
+|Integer
+|0
+|If the value is greater than 0, random items of equipment will be generated again if no one character in the party can master the skill that is needed to use them.
+|}
