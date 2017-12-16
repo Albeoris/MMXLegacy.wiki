@@ -1,4 +1,4 @@
 Welcome to the MMXLegacy wiki!
 
-[[Bug fixes]]
-[[Customization of features]]
+* [[Bug fixes]]
+* [[Customization of features]]
