@@ -1,5 +1,5 @@
 {|
-!style="font-size:26%;"| Key
+!Key
 !Type
 !Default
 !Description
