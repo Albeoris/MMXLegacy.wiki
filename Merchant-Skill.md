@@ -1,4 +1,4 @@
-This expansion adds a new skill to the race of humans: **Merchant**.
+This expansion adds a new skill for the **human race**: **Merchant**.
 
 **Name:** Merchant
 
