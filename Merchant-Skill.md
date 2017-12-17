@@ -10,7 +10,11 @@ This expansion adds a new skill for the **human race**: **Merchant**.
 * **Grandmaster:** Sellers buy and sell items at real price.
 
 # Notes
+The skill is available on the character's skills page **after creating the party**.
+
 **Sources** can be found [here](https://github.com/Albeoris/MMXLegacy/tree/master/Mods/MerchantSkill).
+
+**Release** can be found [here](https://www.nexusmods.com/mightandmagicx/mods/6?tab=files)
 
 **Teachers:** Oscar/Mabo, Largo, Yeshtar
 
