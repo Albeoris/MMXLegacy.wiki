@@ -1,0 +1,17 @@
+This expansion adds a new skill to the race of humans: **Merchant**.
+
+**Name:** Merchant
+
+**Description:** The higher this skill, the cheaper you buy and the more expensive you sell.
+
+* **Novice:** Reduces the difference between the actual price of the item and the vendor's proposed 1% for each skill level.
+* **Expert:** Doubles the effect.
+* **Master:** Triples the effect.
+* **Grandmaster:** Sellers buy and sell items at real price.
+
+# Notes
+**Sources** can be found [here](https://github.com/Albeoris/MMXLegacy/tree/master/Mods/MerchantSkill).
+
+**Teachers:** Oscar/Mabo, Largo, Yeshtar
+
+To get a bonus, the merchant must be alive.
