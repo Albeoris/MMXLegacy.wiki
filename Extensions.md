@@ -1,6 +1,6 @@
 The most interesting part of the game resources is located in external files.
 
-You can find and change them in this directory: **\Might & Magic X - Legacy\Might and Magic X Legacy_Data\StreamingAssets\**
+You can find and change them in this directory: **Might & Magic X - Legacy\Might and Magic X Legacy_Data\StreamingAssets**
 
 To avoid conflicts with other mods, we recommend to create new files which only you will use.
 Use unique identifiers that do not intersect with other mods.
