@@ -2,4 +2,5 @@ To change the configuration of a feature, edit the file **\Might & Magic X - Leg
 
 Use Notepad++ or any other text editor with Unix-like new line separators.
 
+* [[GUI]]
 * [[Gameplay]]
